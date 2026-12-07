@@ -1,135 +1,160 @@
-<h1 align="center">Hi, I'm Kamilla 👋</h1>
+\<h1 align="center">Hi, I'm Kamilla 👋\</h1>
 
-<p align="center">
-  Transitioning into tech • Focused on front-end development • Learning by building
-</p>
-
----
-
-### 🚀 About Me
-
-- 🌱 Currently learning **JavaScript**
-- 💻 Building projects to transform theory into practical skills
-- 🎯 Focused on becoming a **Front-end Developer**
-- 📍 Based in Brazil
+\<p align="center">
+&#x20; Front-End Development • JavaScript • React • User Experience
+\</p>
 
 ---
 
-### 🛠️ Tech Stack
+## 🚀 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
-</p>
+I'm a front-end developer in training with a Bachelor's degree in Biological Sciences and a professional background in scientific research, hospitality, and event coordination.
 
----
-### 📚 Learning Journey
+Currently transitioning into technology, I'm building my technical foundation through independent projects and hands-on problem solving.
 
-This section tracks my progress as I learn web development through courses, challenges, and personal projects.
+My interests go beyond building interfaces. I enjoy understanding how applications behave, organizing their logic, managing interactive states, and translating user experience requirements into technical solutions.
 
-#### ✅ HTML & CSS Fundamentals
-
-Projects built to practice semantic HTML, responsive layouts, and styling:
-
-- 🎮 **MyEsports**
-- 🌏 **My Australia Journey**
-
-#### 🚧 JavaScript Fundamentals (Current Focus)
-
-Projects built to strengthen programming logic, DOM manipulation, functions, events, and problem solving:
-
-- 🔢 **Secret Number Game**
-- 🎲 **Random Number Generator**
-- 🤖 **Discord Bot**
-
-#### 🎯 Next Topics
-
-- DOM Manipulation (Advanced)
-- APIs and Asynchronous JavaScript
-- Responsive Interfaces
-- React
+📍 Based in Brazil.
 
 ---
 
-### 📌 Portfolio Projects
+## 🛠️ Tech Stack
 
-#### 🎮 MyEsports
-Front-end project focused on tracking esports matches based on user interests.
+### Front-End Technologies
 
-**Tech:** HTML, CSS
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+\</p>
 
-👉 https://github.com/kamillamacedo/myesports
+### Development Tools, Design & Deployment
 
----
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=vite,git,github,vscode,figma,vercel](https://skillicons.dev/icons?i=vite,git,github,vscode,figma,vercel)" /> \</p>
 
-#### 🌏 My Australia Journey
+### Technical Skills
 
-Personal travel website inspired by a course project, redesigned to share my real journey in Australia with destinations, timeline, tips, and gallery.
-
-**Tech:** HTML, CSS
-
-👉 https://github.com/kamillamacedo/my-australia-journey
-
----
-
-### 🧪 Study Projects
-
-Projects created specifically to reinforce concepts and practice new skills.
-
-#### 🔢 Secret Number Game
-
-Interactive game created while learning JavaScript fundamentals.
-
-**Tech:** HTML, CSS, JavaScript
-
-👉 https://github.com/kamillamacedo/secret-number-game
+- Semantic HTML and responsive CSS
+- Flexbox, CSS Grid, and mobile-first development
+- JavaScript (ES6+) and ES Modules
+- React fundamentals and JSX
+- DOM manipulation and event-driven programming
+- State management and application logic
+- CRUD operations and data persistence
+- REST API consumption and asynchronous JavaScript
+- UI prototyping and reusable component design
+- Version control and incremental development
 
 ---
 
-#### 🎲 Random Number Generator
+## 📌 Featured Projects
 
-JavaScript practice project focused on functions, user input, and randomization.
+### 🌏 My Australia Journey
 
-**Tech:** HTML, CSS, JavaScript
+A personal travel website documenting my experience living, studying, and traveling in Western Australia between 2009 and 2010.
 
-👉 https://github.com/kamillamacedo/random-number-generator
+Originally inspired by an Alura course project, it evolved into an independently redesigned multi-page application featuring an original visual identity, modular JavaScript architecture, and interactive components.
 
----
+**Technical highlights:**
 
-#### 🤖 Discord Bot
+- Original visual identity and responsive layouts
+- Data-driven architecture and dynamic DOM rendering
+- Interactive timeline, destination modals, and photo gallery
+- Client-side persistence with localStorage
 
-Project created to practice JavaScript logic, events, and interaction with external platforms.
+**Stack:** HTML · CSS · JavaScript · Vite
 
-**Tech:** JavaScript
-
-👉 https://github.com/kamillamacedo/valorant-bot
-
----
-
-### 📈 Currently Working On
-
-- Deepening my JavaScript fundamentals  
-- Adding interactivity to my personal projects
-- Learning best practices with Git and GitHub  
-- Building consistency in coding 
+🔗 [Repository](https://github.com/kamillamacedo/my-australia-journey) | [Live Demo](https://my-australia-journey.vercel.app/)
 
 ---
 
-### 📊 GitHub Stats
+### ⏱️ Fokus — Pomodoro Timer & Task Manager
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kamillamacedo&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+A productivity application combining a Pomodoro timer with an integrated task manager, based on Alura's front-end development courses.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kamillamacedo&theme=tokyonight&hide_border=true" />
-</p>
+My independent contributions focused on refactoring the JavaScript architecture and developing interaction rules that address user experience scenarios beyond the guided exercises.
+
+**Technical highlights:**
+
+- Independent timer states and centralized configuration
+- Event delegation and dispatch tables
+- Bidirectional communication using custom events
+- State-based task management and interaction rules
+- Browser-based persistence and REST API consumption
+
+**Stack:** HTML · CSS · JavaScript · REST API
+
+The online demo uses localStorage, while the main branch retains the course-based REST API integration.
+
+🔗 [Repository](https://github.com/kamillamacedo/pomodoro-fokus) | [Live Demo](https://pomodoro-fokus-six.vercel.app/)
 
 ---
 
-### 🤝 Let's Connect
+### 🎮 MyEsports
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kamillamacedo">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
+**Status:** In active development
+
+A personal project designed to simplify esports match discovery by focusing on the games, teams, and players that matter to each user.
+
+Initially developed using HTML and CSS, the project has transitioned to a React and Vite development environment and is currently being redesigned as a single-page application.
+
+**Current development focus:**
+
+- React and component-based architecture
+- Multi-step user experience
+- Reusable UI components
+- Interface design and prototyping
+
+**Stack:** HTML · CSS · JavaScript · React · Vite · Figma
+
+🔗 [Repository](https://github.com/kamillamacedo/myesports)
+
+---
+
+## 🧪 Study Projects
+
+Smaller projects developed to reinforce programming fundamentals and explore specific JavaScript concepts.
+
+| Project                    | Learning Focus                           | Repository                                                               |
+| -------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
+| 🔢 Secret Number Game      | Programming logic and DOM manipulation   | [View Project](https://github.com/kamillamacedo/secret-number-game)      |
+| 🎲 Random Number Generator | Functions, user input, and randomization | [View Project](https://github.com/kamillamacedo/random-number-generator) |
+
+---
+
+## 📚 Currently Working On
+
+Deepening my knowledge of React and applying what I learn to the development of [MyEsports](https://github.com/kamillamacedo/myesports).
+
+---
+
+## 🎯 Professional Goals
+
+My goal is to establish my career as a front-end developer, contributing to meaningful projects while strengthening my technical and problem-solving skills.
+
+In the long term, I aim to become a well-rounded software developer, expanding my knowledge beyond the front end and developing a broader understanding of software development and application architecture.
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats-sigma-five.vercel.app/api?username=kamillamacedo&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats-sigma-five.vercel.app/api?username=kamillamacedo\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=kamillamacedo&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kamillamacedo\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/kamillamacedo](https://www.linkedin.com/in/kamillamacedo)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile!
+\</p>
+
