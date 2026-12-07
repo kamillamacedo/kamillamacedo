@@ -1,8 +1,9 @@
-\<h1 align="center">Hi, I'm Kamilla 👋\</h1>
 
-\<p align="center">
-&#x20; Front-End Development • JavaScript • React • User Experience
-\</p>
+<h1 align="center">Hi, I'm Kamilla 👋</h1>
+
+<p align="center">
+  Front-End Development • JavaScript • React • User Experience
+</p>
 
 ---
 
@@ -22,13 +23,15 @@ My interests go beyond building interfaces. I enjoy understanding how applicatio
 
 ### Front-End Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
 ### Development Tools, Design & Deployment
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=vite,git,github,vscode,figma,vercel](https://skillicons.dev/icons?i=vite,git,github,vscode,figma,vercel)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vite,git,github,vscode,figma,vercel" />
+</p>
 
 ### Technical Skills
 
@@ -113,9 +116,9 @@ Initially developed using HTML and CSS, the project has transitioned to a React 
 
 Smaller projects developed to reinforce programming fundamentals and explore specific JavaScript concepts.
 
-| Project                    | Learning Focus                           | Repository                                                               |
-| -------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
-| 🔢 Secret Number Game      | Programming logic and DOM manipulation   | [View Project](https://github.com/kamillamacedo/secret-number-game)      |
+| Project | Learning Focus | Repository |
+|---|---|---|
+| 🔢 Secret Number Game | Programming logic and DOM manipulation | [View Project](https://github.com/kamillamacedo/secret-number-game) |
 | 🎲 Random Number Generator | Functions, user input, and randomization | [View Project](https://github.com/kamillamacedo/random-number-generator) |
 
 ---
@@ -136,25 +139,24 @@ In the long term, I aim to become a well-rounded software developer, expanding m
 
 ## 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats-sigma-five.vercel.app/api?username=kamillamacedo&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats-sigma-five.vercel.app/api?username=kamillamacedo\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=kamillamacedo&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=kamillamacedo&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kamillamacedo\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kamillamacedo&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/kamillamacedo](https://www.linkedin.com/in/kamillamacedo)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kamillamacedo">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; Thanks for visiting my profile!
-\</p>
-
+<p align="center">
+  Thanks for visiting my profile!
+</p>
